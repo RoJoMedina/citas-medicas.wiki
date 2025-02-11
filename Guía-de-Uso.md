@@ -8,6 +8,7 @@ Para ejecutar el sistema necesitas tener instalado:
 
 ### Clonar el repositorio:
 git clone https://github.com/TU-USUARIO/citas-medicas.git
+
 cd citas-medicas
 ### Compilar el codigo 
 javac -d out src/*.java
