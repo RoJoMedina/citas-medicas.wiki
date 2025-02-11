@@ -18,16 +18,16 @@ jar cvfm SistemaCitas.jar manifest.txt -C out .
 java -jar SistemaCitas.jar
 
 ## Uso del Programa
-### ** 1. Al iniciar, el sistema pedirá usuario y contraseña de administrador.
-### ** 2. Una vez dentro, el menú permitirá:
+### 1. Al iniciar, el sistema pedirá usuario y contraseña de administrador.
+### 2. Una vez dentro, el menú permitirá:
 Registrar doctores.
 Registrar pacientes.
 Crear citas médicas.
 Salir del programa.
-### ** 3. Los datos ingresados se almacenan automáticamente en archivos CSV dentro de db/.
-### ** 4. Seguridad (Control de Acceso)**  
-📌 **Título:** `Seguridad`  
-📌 **Contenido:**
+### 3. Los datos ingresados se almacenan automáticamente en archivos CSV dentro de db/.
+### 4. Seguridad (Control de Acceso)  
+📌 Título: `Seguridad`  
+📌 Contenido:
 ```md
 # Seguridad y Control de Acceso
 
