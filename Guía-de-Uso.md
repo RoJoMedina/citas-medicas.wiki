@@ -17,7 +17,7 @@ jar cvfm SistemaCitas.jar manifest.txt -C out .
 ### Ejecutar el programa
 java -jar SistemaCitas.jar
 
-##Uso del Programa
+## Uso del Programa
 ### ** 1. Al iniciar, el sistema pedirá usuario y contraseña de administrador.
 ### ** 2. Una vez dentro, el menú permitirá:
 Registrar doctores.
