@@ -1,5 +1,3 @@
-# Proyecto: Estructura del Código
-
 ## Diagrama de Clases  
 El programa sigue el paradigma de Programación Orientada a Objetos (POO).  
 Las clases principales del sistema son:
