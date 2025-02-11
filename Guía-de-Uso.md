@@ -26,16 +26,13 @@ Crear citas médicas.
 Salir del programa.
 ### 3. Los datos ingresados se almacenan automáticamente en archivos CSV dentro de db/.
 ### 4. Seguridad (Control de Acceso)  
-📌 Título: `Seguridad`  
-📌 Contenido:
-```md
-# Seguridad y Control de Acceso
 
-## 🔹 Control de Acceso mediante Administradores
+## Seguridad y Control de Acceso
+
 El sistema implementa un control de acceso para garantizar que solo usuarios autorizados puedan acceder.
 
 ### ¿Cómo funciona?
-- Al iniciar el programa, se solicita **usuario y contraseña**.
+- Al iniciar el programa, se solicita usuario y contraseña.
 - Solo los administradores registrados pueden ingresar.
 - Si las credenciales son incorrectas, el sistema pedirá intentar de nuevo.
 
